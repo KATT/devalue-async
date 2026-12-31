@@ -270,8 +270,8 @@ importers:
         specifier: 3.1.0
         version: 3.1.0(prettier@3.10.0)
       prettier-plugin-sh:
-        specifier: 0.20.0
-        version: 0.20.0(prettier@3.10.0)
+        specifier: 0.21.0
+        version: 0.21.0(prettier@3.10.0)
       release-it:
         specifier: 21.3.0
         version: 21.3.0(@types/node@26.6.5)(magicast@0.5.5)(supports-color@7.2.0)
@@ -2916,9 +2916,9 @@ packages:
       prettier:
         optional: true
 
-  prettier-plugin-sh@0.20.0:
-    resolution: {integrity: sha512-z2LxwlQWP5qon1d16tAWjIKuMNeEiT6CjkG4lCBAxnRS0SmDkw2463wVxNGlbnpDfq0OTcB77T3bI91uTv9xmA==}
-    engines: {node: '>=16.0.0'}
+  prettier-plugin-sh@0.21.0:
+    resolution: {integrity: sha512-2z4SZ3Per2sxKs3sdK35GVodQbb/RGOQHm7HfBUWCFJbdTIBmm2+ViYJ/qkjGS2v8Zpk3G/ErlPUqYsDHdkquA==}
+    engines: {node: '>=18.0.0'}
     peerDependencies:
       prettier: ^3.6.0
 
@@ -3087,9 +3087,9 @@ packages:
     resolution: {integrity: sha512-/cSQgaLDEmed+AIC2KAd1A5k4sy8bbWy3ObBDUE2+JmiwolTBuc87TlwlTSnBJVPa7+zfGv28J63xzznFRv5tQ==}
     engines: {node: '>=18'}
 
-  sh-syntax@0.7.0:
-    resolution: {integrity: sha512-sgMyAxpHiGgAaNg+gD3ad41vha24CzIjjghD4mdiON1lUafZPLJNYknyjcXmU4geilPstd69zCKkpccY0YvajA==}
-    engines: {node: '>=16.0.0'}
+  sh-syntax@0.8.8:
+    resolution: {integrity: sha512-TfEE57ShRjwJO4BH/HYgrWJ+N1il+Hoe9y1eZdyKxrPAYI4CsDF0nJF1C+JgeMOOvkSxegmZ/WwoJD6pz8yGig==}
+    engines: {node: '>=18.0.0'}
 
   shebang-command@2.0.0:
     resolution: {integrity: sha512-kHxr2zZpYtdmrN1qDjrrX/Z1rR1kG8Dx+gkpK1G4eXmvXswmcE1hTWBWYUzlraYw1/yZp6YuDY77YtvbN0dmDA==}
@@ -6161,11 +6161,11 @@ snapshots:
     optionalDependencies:
       prettier: 3.10.0
 
-  prettier-plugin-sh@0.20.0(prettier@3.10.0):
+  prettier-plugin-sh@0.21.0(prettier@3.10.0):
     dependencies:
       '@reteps/dockerfmt': 0.5.4
       prettier: 3.10.0
-      sh-syntax: 0.7.0
+      sh-syntax: 0.8.8
 
   prettier@3.10.0: {}
 
@@ -6368,7 +6368,7 @@ snapshots:
     dependencies:
       markdownlint-rule-helpers: 0.28.0
 
-  sh-syntax@0.7.0: {}
+  sh-syntax@0.8.8: {}
 
   shebang-command@2.0.0:
     dependencies:
